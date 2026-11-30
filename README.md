@@ -180,8 +180,8 @@ I'm new to AutoHotkey and made this script quickly because I was used to the mac
 ## Troubleshooting
 
 - **Script doesn't run**: Ensure AutoHotkey v1 is installed (v2 syntax is different).
-- **Nothing happens in OneNote**: Make sure OneNote is the active window.
-- **No tray icon**: Check if AHK is blocked by antivirus or group policies.
+- **Nothing happens in OneNote**: Make sure OneNote is the active window, or run the script with **UI Access** (`AutoHotkeyU64_UIA.exe`) if OneNote is running with elevated privileges.
+- **No tray icon**: Check if AHK is blocked by antivirus or group policies, and ensure `#Persistent` is at the top of the script.
 
 ## Contributing
 
