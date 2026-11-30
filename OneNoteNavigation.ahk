@@ -1,5 +1,6 @@
+#Persistent
 #SingleInstance Force
-#IfWinActive ahk_exe onenote.exe
+#IfWinActive ahk_exe ONENOTE.EXE
 
 +WheelUp::Send {WheelLeft}
 +WheelDown::Send {WheelRight}
